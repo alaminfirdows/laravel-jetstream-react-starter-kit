@@ -1,8 +1,8 @@
-import SectionBorder from '@/Components/SectionBorder';
+import SectionBorder from '@/components/SectionBorder';
 import AppLayout from '@/layouts/app-layout';
-import DeleteTeamForm from '@/Pages/Teams/Partials/DeleteTeamForm';
-import TeamMemberManager from '@/Pages/Teams/Partials/TeamMemberManager';
-import UpdateTeamNameForm from '@/Pages/Teams/Partials/UpdateTeamNameForm';
+import DeleteTeamForm from '@/pages/Teams/Partials/DeleteTeamForm';
+import TeamMemberManager from '@/pages/Teams/Partials/TeamMemberManager';
+import UpdateTeamNameForm from '@/pages/Teams/Partials/UpdateTeamNameForm';
 import { JetstreamTeamPermissions, Role, Team, TeamInvitation, User } from '@/types';
 
 interface UserMembership extends User {

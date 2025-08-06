@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace App\Http\Middleware;
 
 use Illuminate\Http\Request;
@@ -35,9 +37,12 @@ class HandleInertiaRequests extends Middleware
      */
     public function share(Request $request): array
     {
-        return [
-            ...parent::share($request),
-            //
-        ];
+        $data = parent::share($request);
+
+        // if ($request->routeIs('projects.show')) {
+        //     $data['app']['embedded_script_url'] = config('core.embedded_script_url');
+        // }
+
+        return $data;
     }
 }

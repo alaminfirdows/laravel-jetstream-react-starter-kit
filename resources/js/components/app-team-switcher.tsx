@@ -1,6 +1,10 @@
-'use client';
-
+import { SidebarMenu, SidebarMenuButton, SidebarMenuItem, useSidebar } from '@/components/ui/sidebar';
+import { Team, User } from '@/types';
+import { Link, router } from '@inertiajs/react';
 import { ChevronsUpDown, Circle, CircleCheck, Plus, Settings2 } from 'lucide-react';
+import { useState } from 'react';
+import AppLogo from './app-logo';
+('use client');
 
 import {
     DropdownMenu,
@@ -10,12 +14,6 @@ import {
     DropdownMenuSeparator,
     DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import { SidebarMenu, SidebarMenuButton, SidebarMenuItem, useSidebar } from '@/components/ui/sidebar';
-import { Team, User } from '@/types';
-import { router } from '@inertiajs/core';
-import { Link } from '@inertiajs/react';
-import { useState } from 'react';
-import AppLogo from './app-logo';
 
 export function AppTeamSwitcher({ user, teams }: { user: User; teams: Team[] }) {
     const { isMobile } = useSidebar();
